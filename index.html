@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Despensa Don Vicente</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <h1>Despensa Don Vicente</h1>
+
+    <h2>Registrar producto</h2>
+
+<form>
+    <input type="text" id="nombre" placeholder="Nombre del producto">
+    <input type="text" id="categoria" placeholder="Categoria">
+    <input type="number" id="precio" placeholder="Precio">
+    <input type="number" id="stock" placeholder="Stock">
+    <input type="text" id="marca" placeholder="Marca">
+
+    <button type="button" id="agregar">Agregar producto</button>
+</form>
+
+
+    <h2>Buscar producto</h2>
+
+    <input type="text" id="buscar" placeholder="Ingrese codigo">
+    <button type="button" id="btnbuscar">Buscar</button>
+<h2>Productos disponibles</h2>
+
+<table border="1">
+    <thead>
+    <tr>
+        <th>ID Firebase</th>
+        <th>Nombre</th>
+        <th>Categoria</th>
+        <th>Precio</th>
+        <th>Stock</th>
+        <th>Marca</th>
+    </tr>
+</thead>
+
+    <tbody id="tablaProductos">
+    </tbody>
+</table>
+    <p></p>
+
+    <script type="module" src="./app.js"></script>
+
+</body>
+</html>
